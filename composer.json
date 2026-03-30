@@ -1,0 +1,6 @@
+{
+    "name": "telegram-earning-bot",
+    "description": "Telegram earning bot on Render",
+    "type": "project",
+    "require": {}
+}
